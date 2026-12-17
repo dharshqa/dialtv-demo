@@ -1,0 +1,55 @@
+#EXTM3U url-tvg="https://dharshqa.github.io/dialtv-demo/guide.xml"
+#EXTINF:-1 tvg-id="demo.101" tvg-name="Northwind News" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/101.png" group-title="News",Northwind News
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.102" tvg-name="Harbor 24" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/102.png" group-title="News",Harbor 24
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.103" tvg-name="Meridian World" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/103.png" group-title="News",Meridian World
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.104" tvg-name="Civic Daily" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/104.png" group-title="News",Civic Daily
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.105" tvg-name="Lantern Business" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/105.png" group-title="News",Lantern Business
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.201" tvg-name="Pulse Sports 1" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/201.png" group-title="Sports",Pulse Sports 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.202" tvg-name="Pulse Sports 2" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/202.png" group-title="Sports",Pulse Sports 2
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.203" tvg-name="Summit Arena" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/203.png" group-title="Sports",Summit Arena
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.204" tvg-name="Tideline Racing" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/204.png" group-title="Sports",Tideline Racing
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.205" tvg-name="Courtside" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/205.png" group-title="Sports",Courtside
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.301" tvg-name="Cinema Lumen" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/301.png" group-title="Movies",Cinema Lumen
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.302" tvg-name="Reelhouse" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/302.png" group-title="Movies",Reelhouse
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.303" tvg-name="Starlight Classics" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/303.png" group-title="Movies",Starlight Classics
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.304" tvg-name="Midnight Screen" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/304.png" group-title="Movies",Midnight Screen
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.401" tvg-name="Tiny Planet" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/401.png" group-title="Kids",Tiny Planet
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.402" tvg-name="Paper Kite Kids" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/402.png" group-title="Kids",Paper Kite Kids
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.403" tvg-name="Owl & Acorn" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/403.png" group-title="Kids",Owl & Acorn
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.501" tvg-name="Wild Atlas" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/501.png" group-title="Documentary",Wild Atlas
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.502" tvg-name="Deep Blue Channel" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/502.png" group-title="Documentary",Deep Blue Channel
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.503" tvg-name="Orbit Science" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/503.png" group-title="Documentary",Orbit Science
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.504" tvg-name="Timeline History" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/504.png" group-title="Documentary",Timeline History
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.601" tvg-name="Echo Music" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/601.png" group-title="Music",Echo Music
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.602" tvg-name="Vinyl Lounge" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/602.png" group-title="Music",Vinyl Lounge
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.603" tvg-name="Neon Beats" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/603.png" group-title="Music",Neon Beats
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.701" tvg-name="Open Kitchen" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/701.png" group-title="Lifestyle",Open Kitchen
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.702" tvg-name="Wanderlust Travel" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/702.png" group-title="Lifestyle",Wanderlust Travel
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.703" tvg-name="Home & Grain" tvg-logo="https://dharshqa.github.io/dialtv-demo/logos/703.png" group-title="Lifestyle",Home & Grain
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
